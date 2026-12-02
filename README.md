@@ -15,7 +15,7 @@
 
 ---
 
-## 📊 At a Glance
+## At a Glance
 
 | 💰 Net Sales | 📈 Profit | 📦 Units Sold | 🧾 Orders | 🛍️ Avg. Order Value |
 |:---:|:---:|:---:|:---:|:---:|
@@ -28,7 +28,7 @@
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 Give management a single place to see **what sells, where it sells, and how promotions affect revenue**, and let them slice the data by date, customer, product and promotion.
 
@@ -42,7 +42,7 @@ Give management a single place to see **what sells, where it sells, and how prom
 
 ---
 
-## 🗂️ Dashboard Pages
+## Dashboard Pages
 
 ### 1. Overview
 KPI card, bubble map of net sales by city, average discount by promotion, profit vs net sales scatter plot, and a sales trend line from 2020 to 2023.
@@ -75,7 +75,7 @@ A drill-through table of every order with slicers for **date, customer, product 
 </p>
 ---
 
-## 💡 Key Insights
+## Key Insights
 
 1. **Sales are concentrated in a few premium products.** The top 5 (iPhone 14, MacBook Air, Sony Bravia 55" TV, Galaxy S21, HP Pavilion) bring in about **₹90M of the ₹122M**, roughly **74%** of net sales.
 2. **Revenue is driven by price, not volume.** Units sold per product are very similar (about 200 to 280 across the top and bottom 5), yet the best product earns over 1,000x more than the weakest (₹21.4M vs ₹21K for Colgate Toothpaste).
@@ -86,7 +86,7 @@ A drill-through table of every order with slicers for **date, customer, product 
 
 ---
 
-## 🧱 Data Model
+## Data Model
 
 Star schema with one fact table and four dimensions:
 
@@ -129,7 +129,7 @@ Two extra date tables power the side-by-side period comparison, and a dedicated 
 
 ---
 
-## 🛠️ Skills Demonstrated
+## Skills Demonstrated
 
 | Area | Details |
 |---|---|
@@ -141,14 +141,14 @@ Two extra date tables power the side-by-side period comparison, and a dedicated 
 
 ---
 
-## ▶️ How to Open
+## How to Open
 
 1. Download **`Electrohub.pbix`** from this repository.
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Add a **product category** dimension (Electronics, Fashion, Home) for category-level analysis
 - Convert the daily trend to **monthly / quarterly** views with year-over-year comparison
@@ -157,7 +157,7 @@ Two extra date tables power the side-by-side period comparison, and a dedicated 
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 ├── Electrohub.pbix          # Power BI report
@@ -167,8 +167,3 @@ Two extra date tables power the side-by-side period comparison, and a dedicated 
 
 ---
 
-## 👤 Author
-
-**Yashika Mule** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/yashika-mule-91668b248/) &nbsp;|&nbsp; [Email](yashikamule219@gmal.com)
-
-*This was my first Power BI project. Feedback is welcome!*
